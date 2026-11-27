@@ -1,0 +1,32 @@
+Build a real-time Free Fire Esports Tournament & Earning web/mobile app named "CC Coin Earning" with an ultra-premium, power-packed dark neon 3D/glassmorphism esports UI, a prominent large glowing CC Coin logo in the top header, and Firebase Realtime Database + Firestore backend (prioritizing rich visual polish and premium effects over lag removal):
+
+0. REAL-TIME SYSTEM DISCLOSURE UPFRONT:
+- Clearly communicate upfront across the onboarding/home screen that every feature in the app—including slots, wallet credits, room credentials, notifications, leaderboards, bans, and match results—operates in real time.
+
+1. PURE IN-APP REGISTRATION ONLY (ZERO GMAIL/GOOGLE REDIRECT) & REAL-TIME BAN POP-UP:
+- Single self-contained Registration screen (NO login tab, NO Google OAuth, and NO external Gmail login/redirect—use silent `signInAnonymously()` under the hood with custom database profile binding).
+- Fields: Username, Password, Free Fire UID, Player's own UPI ID / Phone Number, and optional "Referral Code".
+- Enforce unique Usernames & FF UIDs. Valid referral codes award ₹5 instant bonus coins to the referrer in real time.
+- If the admin bans a user or FF UID in real time, immediately trigger a full-screen "Account / UID Banned" pop-up and block access.
+
+2. UNIFIED ₹10 ENTRY LOBBIES (BR, CS & LONE WOLF), PER-KILL ₹2/₹5, PROPORTIONAL BOOYAH PRIZES & 50+ GEOMETRIC SLOTS:
+- Mode tabs: Battle Royale (BR: Solo, Duo, Squad, 1v1 — no Solo vs Squad), Clash Squad (CS: 1v1, 2v2, 3v2, 4v4), and Lone Wolf.
+- Unified ₹10 Entry Fee & Balanced Prize Tiers across ALL three modes (BR, CS, and Lone Wolf):
+  - **₹10 Entry Lobbies (Standard across BR, CS & Lone Wolf):** Entry fee ₹10 with **₹2 or ₹5 Per-Kill** rewards and a proportionally balanced **Booyah / Win Prize** (e.g., ₹100 Booyah in Lone Wolf/1v1-style slots, or ₹100–₹200 Booyah + ₹2/₹5 Per-Kill in BR/CS lobbies so the prize pool scales fairly with entry fees), plus higher entry tiers from ₹20, ₹25 up to ₹100.
+- Identical 50+ Visible Geometric Slot Grid across BR, CS, and Lone Wolf: Render the same signature 50+ geometric **Triangle** and **Four-Corner Diamond/Square** neon slot cards (`Slot #1` to `Slot #52+`) across Battle Royale, Clash Squad, and Lone Wolf lobbies so players can clearly see live open/booked counts and tap any open slot to join immediately.
+- Strict Privacy & Room History Lock: Booked slots display `"BOOKED (LOCKED)"` without exposing other players' usernames/UIDs (visible only in Admin Join History), while showing `"YOUR SLOT"` for the current player.
+- Join Sound Prompt: Immediately when a player joins a match, play a sound alert along with the message/prompt: *"आपका टाइम अभी बहुत जल्दी आ चुका है। कृपया साउंड में ध्यान दीजिए और अपना रूम आईडी पासवर्ड जॉइन कीजिए।"* ("Your time has come very soon. Please pay attention to the sound and join your Room ID & Password.").
+- Joined-Only Room ID & Password Publishing + History: When the admin publishes Room ID & Password for a match, it appears inside the **Joined Player's Match/Room History** (and active joined match card) exclusively for players who joined that match, accompanied by a distinct Room ID/Password sound alert only for those joined players.
+
+3. WEEKLY LEADERBOARD (₹500 #1 PRIZE) & IN-HOUSE CC COIN EARNING PROMO ADS ONLY (NO EXTERNAL APP ADS):
+- Include a real-time Weekly Leaderboard that ranks players live throughout the week and clearly highlights the ₹500 winning prize for the #1 ranked player at the end of the week, along with live weekly countdown/reset info and admin ability to award/confirm the ₹500 weekly #1 reward.
+- Display sleek, animated in-app promo banners/ads strictly promoting "CC Coin Earning" itself (its ₹10 entry lobbies with ₹2/₹5 per-kill & Booyah prizes, ₹10–₹100 tournaments, ₹5 referral bonus, ₹500 weekly #1 leaderboard prize, live winners, and wallet features)—never show third-party external app ads.
+
+4. PLAYER'S OWN DYNAMIC UPI QR CODE, 2–3s AUTO-CREDIT WALLET (₹1–₹1000) & WITHDRAW (7327027368):
+- Add Coin (₹1–₹1000): Generates a dynamic scannable UPI QR code mapped directly to the registered player's own UPI ID and name (`upi://pay?pa=<PlayerUPI>&pn=<PlayerUsername>&am=<Amount>&tn=<UserID_TxnID>`). After payment confirmation, runs a 2–3 second verification animation, shows a "Payment Successful!" pop-up with sound, and credits coins to that player's wallet in real time.
+- Withdraw: Linked to payout/support number `7327027368`; updates status in real time (`Processing` -> `Successful`) upon admin approval.
+
+5. RULES, MATCH START GUIDE, WHATSAPP CHANNEL SUPPORT & 5-CLICK ADMIN PANEL:
+- Include "Rules & Match Start Guide" and "Support" with my dynamic WhatsApp Channel link (editable only from the Admin Panel), support number `7327027368`, and help for payment, room ID, and ban issues.
+- 5 taps on the top "CC Coin" balance button opens a PIN-protected Admin Panel to update the WhatsApp Channel link & in-house promo banners, view Match Join History (usernames & FF UIDs), approve/reject withdrawals, adjust coins, manage/award the ₹500 Weekly Leaderboard #1 prize, create/edit BR/CS/Lone Wolf matches (with ₹10 entry, ₹2/₹5 per-kill & Booyah prizes), publish Room ID & Password into joined players' history (triggering sound for joined players only), publish Winner/Loser & Per-Kill history, and Ban/Unban users or FF UIDs in real time.
+- Global Withdrawal & Live Activity Sound Alerts: Include a global notification bell, live activity ticker with sound alerts whenever a user withdraws (e.g., `"Rahul withdrew ₹100"`) or wins, and 5-minute automated updates (without publicly broadcasting ban events).
